@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#07111f" />
+  <meta name="description" content="Endrias Tensay — Computer Science & Engineering student, software developer, and AI engineering enthusiast building practical digital products." />
+  <meta property="og:title" content="Endrias Tensay | Developer Portfolio" />
+  <meta property="og:description" content="Software engineering, AI projects, problem-solving, and studies at Adama Science and Technology University." />
+  <meta property="og:type" content="website" />
+  <title>Endrias Tensay | Developer Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Ethiopic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="site-noise" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Endrias Tensay home">
+        <span class="brand-mark">ET<span>.</span></span>
+        <span class="brand-name">ENDRIAS <b>TENSAY</b></span>
+      </a>
+      <div class="header-tools" aria-label="Display settings">
+        <label class="language-select-wrap" for="languageSelect"><span class="sr-only">Website language</span>
+          <select id="languageSelect" aria-label="Choose language">
+            <option value="en">EN</option>
+            <option value="om">OM</option>
+            <option value="am">አማ</option>
+          </select>
+        </label>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" title="Switch theme"><span id="themeIcon" aria-hidden="true">☼</span></button>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#stack" data-i18n="nav.stack">Tech stack</a>
+        <a href="#progress" data-i18n="nav.progress">Progress</a>
+        <a href="#journey" data-i18n="nav.education">Education</a>
+        <a href="#connect" data-i18n="nav.connect">Connect</a>
+        <a class="nav-cta" href="#collaborate" data-i18n-html="nav.collaborate">Let's collaborate <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-pad">
+      <div class="hero-grid container">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="status-dot"></span> <span data-i18n="hero.eyebrow">COMPUTER SCIENCE &amp; ENGINEERING · ETHIOPIA</span></div>
+          <p class="hero-kicker" data-i18n="hero.kicker">Hello, I'm</p>
+          <h1>Endrias<br /><span class="gradient-text">Tensay.</span></h1>
+          <h2 class="hero-role" data-i18n-html="hero.role">Software Developer <span>&amp;</span> AI Engineering Enthusiast</h2>
+          <p class="hero-description" data-i18n="hero.description">I’m a Computer Science &amp; Engineering student at Adama Science and Technology University. I enjoy building useful web applications, exploring AI, and sharpening my problem-solving skills through code.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects" data-i18n-html="hero.work">Explore my work <span>↘</span></a>
+            <a class="button button-quiet" href="#connect" data-i18n-html="hero.contact">Get in touch <span>↗</span></a>
+          </div>
+          <div class="hero-socials" aria-label="Social profiles">
+            <a href="https://github.com/endriastensay" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GH</a>
+            <a href="https://www.linkedin.com/in/endrias-tensay/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+            <a href="https://t.me/Entn84" target="_blank" rel="noopener noreferrer" aria-label="Telegram">TG</a>
+            <a href="https://x.com/Endrias8416" target="_blank" rel="noopener noreferrer" aria-label="X">𝕏</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal delay-1">
+          <div class="portrait-halo" aria-hidden="true"></div>
+          <div class="hero-photo-card">
+            <img src="assets/profile.webp" alt="Portrait of Endrias Tensay" loading="eager" />
+            <div class="hero-photo-shade"></div>
+            <div class="hero-photo-caption">
+              <span class="portrait-overline">COMPUTER SCIENCE &amp; ENGINEERING</span>
+              <strong>ENDRIAS TENSAY</strong>
+              <span class="portrait-subline">SOFTWARE · AI · BUILDING</span>
+            </div>
+            <span class="portrait-frame-corner" aria-hidden="true">ET / 01</span>
+          </div>
+          <div class="portrait-floating-card portrait-chip-top"><span class="portrait-chip-icon">⌘</span><span><b>Software</b><small>Frontend + Backend</small></span></div>
+          <div class="portrait-floating-card portrait-chip-bottom"><span class="portrait-chip-icon portrait-chip-ai">✳</span><span><b>AI Engineering</b><small>Learning by building</small></span></div>
+          <div class="portrait-side-note">ADAMA · ETHIOPIA</div>
+        </div>
+      </div>
+      <div class="container hero-meta">
+        <span><span class="meta-symbol">⌖</span> <span data-i18n="hero.location">Adama, Ethiopia</span></span>
+        <span data-i18n-html="hero.scroll">SCROLL TO EXPLORE <span class="scroll-arrow">↓</span></span>
+      </div>
+    </section>
+
+    <section class="stats-strip" aria-label="Portfolio highlights">
+      <div class="container stats-grid">
+        <div class="stat-item"><strong>02</strong><span data-i18n="stats.projects">Live web projects</span></div>
+        <div class="stat-item"><strong>CSE</strong><span data-i18n="stats.education">University student</span></div>
+        <div class="stat-item"><strong>03</strong><span data-i18n="stats.languages">Website languages</span></div>
+        <div class="stat-note"><span class="status-dot"></span> <span data-i18n="stats.note">Learning in public</span><br /><small data-i18n="stats.subnote">Building, practising, improving.</small></div>
+      </div>
+    </section>
+
+    <section class="section section-pad" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="section-index" data-i18n="about.index">01 / ABOUT</p><h2 data-i18n-html="about.title">Curious mind.<br /><span class="muted-heading">Builder mindset.</span></h2></div>
+          <p class="section-intro" data-i18n="about.intro">I’m interested in the space where software engineering meets real-world needs. My goal is to grow from a capable student developer into an engineer who can design, build, and improve reliable products.</p>
+        </div>
+        <div class="about-grid">
+          <article class="about-card about-card-main reveal">
+            <div class="card-icon">⌁</div>
+            <p class="card-label" data-i18n="about.workLabel">THE WAY I WORK</p>
+            <h3 data-i18n-html="about.workTitle">Learn the fundamentals.<br />Build things that matter.</h3>
+            <p data-i18n="about.workText">I balance university learning with hands-on projects. I like understanding how a system works, connecting the frontend to the backend, and improving through testing and iteration.</p>
+            <div class="about-tags"><span data-i18n="about.tag1">Curiosity</span><span data-i18n="about.tag2">Consistency</span><span data-i18n="about.tag3">Practical learning</span></div>
+          </article>
+          <article class="about-card reveal delay-1">
+            <div class="card-icon card-icon-blue">⌘</div>
+            <p class="card-label" data-i18n="about.directionLabel">CURRENT DIRECTION</p>
+            <h3 data-i18n="about.directionTitle">Software + AI</h3>
+            <p data-i18n="about.directionText">Developing my software engineering foundation while learning how AI can make digital tools more useful.</p>
+            <span class="card-corner">01</span>
+          </article>
+          <article class="about-card reveal delay-2">
+            <div class="card-icon card-icon-violet">◈</div>
+            <p class="card-label" data-i18n="about.problemLabel">PROBLEM SOLVING</p>
+            <h3 data-i18n="about.problemTitle">Think. Solve. Improve.</h3>
+            <p data-i18n="about.problemText">Practising algorithms and data structures with Codeforces and LeetCode alongside my coursework.</p>
+            <span class="card-corner">02</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-pad section-projects" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="section-index" data-i18n="projects.index">02 / SELECTED WORK</p><h2 data-i18n-html="projects.title">Projects in<br /><span class="muted-heading">the real world.</span></h2></div>
+          <p class="section-intro" data-i18n="projects.intro">A selection of things I’m building and learning from. Explore the live projects or open the source code to see how they’re put together.</p>
+        </div>
+
+        <div class="projects-list">
+          <article class="project-card project-featured reveal">
+            <div class="project-art art-ai">
+              <div class="art-grid"></div>
+              <div class="ai-doc ai-doc-back"><span>PDF</span><i></i><i></i><i></i></div>
+              <div class="ai-doc ai-doc-front"><span class="doc-tag">LEARNING PDF</span><b>Study smarter<br />with context.</b><i></i><i></i><i></i><span class="doc-page">01 / 24</span></div>
+              <div class="ai-orb">✳</div>
+              <span class="art-label">AI · RAG · STUDY TOOLS</span>
+            </div>
+            <div class="project-info">
+              <div class="project-topline"><span class="project-number">01 — <span data-i18n="projects.featured">FEATURED PROJECT</span></span><span class="project-status"><i></i> <span data-i18n="projects.deployed">Deployed project</span></span></div>
+              <h3>AI PDF Study Agent</h3>
+              <p data-i18n="projects.pdfDesc">A Flask-based study workspace that lets learners upload course notes and an optional question PDF, then ask for explanations, solutions, summaries, quizzes, and page-aware references.</p>
+              <div class="project-tags"><span>Python</span><span>Flask</span><span>Gemini API</span><span>ChromaDB</span><span>LlamaIndex</span><span>SQLite</span></div>
+              <div class="project-links"><a href="https://ai-pdf-study-agent.onrender.com/" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n-html="projects.liveApp">Open live app <span>↗</span></a><a href="https://github.com/endriastensay/AI-PDF-Study-Agent" target="_blank" rel="noopener noreferrer" class="text-link text-link-secondary" data-i18n-html="projects.source">View source <span>↗</span></a></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-art art-guzo">
+              <div class="guzo-sun"></div><div class="guzo-road road-one"></div><div class="guzo-road road-two"></div>
+              <div class="guzo-window"><div class="guzo-window-top"><b>GUZO</b><span>↗</span></div><div class="guzo-window-line"></div><div class="guzo-window-line short"></div><div class="guzo-window-button"></div></div>
+              <span class="art-label">WEB APPLICATION</span>
+            </div>
+            <div class="project-info">
+              <div class="project-topline"><span class="project-number">02 — <span data-i18n="projects.liveProject">LIVE PROJECT</span></span><span class="project-status"><i></i> <span data-i18n="projects.deployed">Deployed project</span></span></div>
+              <h3>GUZO</h3>
+              <p data-i18n="projects.guzoDesc">A live web project in my development portfolio. Visit the deployed application to explore the experience and its current features.</p>
+              <div class="project-tags"><span>Web development</span><span>Live deployment</span></div>
+              <div class="project-links"><a href="https://guzo-rv9d.onrender.com/" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n-html="projects.openProject">Open live project <span>↗</span></a></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-art art-hrms">
+              <div class="hrms-panel"><div class="hrms-panel-top"><span>TEAM / EMPLOYEES</span><b>•••</b></div><div class="hrms-avatar-row"><i></i><span></span><b></b></div><div class="hrms-avatar-row"><i></i><span></span><b></b></div><div class="hrms-avatar-row"><i></i><span></span><b></b></div><div class="hrms-panel-foot">DATABASE CONNECTED <em></em></div></div>
+              <span class="art-label">JAVA · JDBC · MYSQL</span>
+            </div>
+            <div class="project-info">
+              <div class="project-topline"><span class="project-number">03 — <span data-i18n="projects.developing">IN DEVELOPMENT</span></span><span class="project-status status-muted"><i></i> <span data-i18n="projects.wip">Work in progress</span></span></div>
+              <h3>Human Resource Management System</h3>
+              <p data-i18n="projects.hrmsDesc">A work-in-progress project exploring Java, JDBC, and MySQL for employee data management and database-backed reporting.</p>
+              <div class="project-tags"><span>Java</span><span>JDBC</span><span>MySQL</span></div>
+              <div class="project-links"><span class="project-status status-muted" data-i18n="projects.privateSource">Development in progress · source not published</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal delay-1">
+            <div class="project-art art-commerce">
+              <div class="commerce-orbit orbit-a"></div><div class="commerce-orbit orbit-b"></div>
+              <div class="commerce-bag"><span>e</span><i></i></div>
+              <div class="commerce-dot dot-a"></div><div class="commerce-dot dot-b"></div>
+              <span class="art-label">JAVA · SQL</span>
+            </div>
+            <div class="project-info">
+              <div class="project-topline"><span class="project-number">04 — <span data-i18n="projects.sourceCode">SOURCE CODE</span></span><span class="project-status status-muted"><i></i> <span data-i18n="projects.repository">Repository project</span></span></div>
+              <h3>E-commerce · Java &amp; SQL</h3>
+              <p data-i18n="projects.ecommerceDesc">A Java and SQL e-commerce project kept in my GitHub repositories. The repository is the best place to follow its source and development.</p>
+              <div class="project-tags"><span>Java</span><span>SQL</span><span>GitHub</span></div>
+              <div class="project-links"><a href="https://github.com/endriastensay/Ecommerce_site-Java-SQL" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n-html="projects.repositoryLink">View repository <span>↗</span></a></div>
+            </div>
+          </article>
+        </div>
+        <div class="projects-footer reveal"><span data-i18n="projects.footer">MORE CODE, EXPERIMENTS &amp; LEARNING</span><a href="https://github.com/endriastensay" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n-html="projects.github">Explore my GitHub <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="section section-pad" id="stack">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="section-index" data-i18n="stack.index">03 / TOOLKIT</p><h2 data-i18n-html="stack.title">My technical<br /><span class="muted-heading">toolbox.</span></h2></div>
+          <p class="section-intro" data-i18n="stack.intro">The tools and concepts I use in coursework and projects. I separate the technologies by what I use them for, rather than grouping everything into one list.</p>
+        </div>
+        <div class="stack-grid">
+          <article class="stack-card reveal">
+            <div class="stack-card-head"><span class="stack-icon">▧</span><span class="stack-category">01</span></div>
+            <h3 data-i18n="stack.frontend">Frontend</h3><p data-i18n="stack.frontendText">Building the interface and experience people interact with.</p>
+            <div class="tech-list"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+          </article>
+          <article class="stack-card reveal delay-1">
+            <div class="stack-card-head"><span class="stack-icon stack-icon-blue">⌘</span><span class="stack-category">02</span></div>
+            <h3 data-i18n="stack.backend">Backend &amp; APIs</h3><p data-i18n="stack.backendText">Application logic, server-side development, and connecting services.</p>
+            <div class="tech-list"><span>Python</span><span>Flask</span><span>Java</span></div>
+          </article>
+          <article class="stack-card reveal delay-2">
+            <div class="stack-card-head"><span class="stack-icon stack-icon-violet">{ }</span><span class="stack-category">03</span></div>
+            <h3 data-i18n="stack.programming">Programming</h3><p data-i18n="stack.programmingText">Languages I practise for software development and problem solving.</p>
+            <div class="tech-list"><span>C++</span><span>Java</span><span>Python</span></div>
+          </article>
+          <article class="stack-card reveal">
+            <div class="stack-card-head"><span class="stack-icon stack-icon-amber">▤</span><span class="stack-category">04</span></div>
+            <h3 data-i18n="stack.databases">Databases</h3><p data-i18n="stack.databasesText">Working with structured data and application storage.</p>
+            <div class="tech-list"><span>MySQL</span><span>SQLite</span><span>ChromaDB</span></div>
+          </article>
+          <article class="stack-card reveal delay-1">
+            <div class="stack-card-head"><span class="stack-icon stack-icon-pink">✳</span><span class="stack-category">05</span></div>
+            <h3 data-i18n="stack.ai">AI &amp; Retrieval</h3><p data-i18n="stack.aiText">Learning to build AI-powered applications grounded in source material.</p>
+            <div class="tech-list"><span>Gemini API</span><span>LlamaIndex</span><span>RAG</span><span>Embeddings</span></div>
+          </article>
+          <article class="stack-card reveal delay-2">
+            <div class="stack-card-head"><span class="stack-icon stack-icon-green">⌁</span><span class="stack-category">06</span></div>
+            <h3 data-i18n="stack.tools">Tools &amp; Foundations</h3><p data-i18n="stack.toolsText">Everyday development tools and core computer science topics.</p>
+            <div class="tech-list"><span>Git</span><span>GitHub</span><span>VS Code</span><span>OOP</span><span>DSA</span><span>Networking</span></div>
+          </article>
+        </div>
+        <p class="stack-footnote"><span>*</span> <span data-i18n="stack.note">These are technologies I have used or studied in projects and coursework. I’m continuing to deepen my experience with each one.</span></p>
+      </div>
+    </section>
+
+    <section class="section section-pad section-progress" id="progress">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="section-index" data-i18n="progress.index">04 / LEARNING PROGRESS</p><h2 data-i18n-html="progress.title">Practice makes<br /><span class="muted-heading">progress.</span></h2></div>
+          <p class="section-intro" data-i18n="progress.intro">I use coding platforms to practise problem solving, strengthen fundamentals, and keep a record of what I’m learning.</p>
+        </div>
+        <div class="progress-grid">
+          <a class="progress-card codeforces-card reveal" href="https://codeforces.com/profile/endriastensay84" target="_blank" rel="noopener noreferrer">
+            <div class="platform-top"><span class="platform-mark cf-mark">CF</span><span class="platform-name">CODEFORCES</span><span class="external-arrow">↗</span></div>
+            <div class="progress-focus" data-i18n="progress.cfFocus">Algorithmic thinking &amp; consistency</div>
+            <div class="progress-divider"></div>
+            <div class="progress-details"><span data-i18n="progress.streak">Maximum streak</span><b>15 days</b></div>
+            <div class="progress-details"><span data-i18n="progress.rank">Current rank status</span><b data-i18n="progress.unrated">Unrated</b></div>
+            <div class="progress-details"><span data-i18n="progress.practice">Practice focus</span><b data-i18n="progress.problemSolving">Problem solving</b></div>
+            <div class="progress-cta" data-i18n-html="progress.cfLink">View Codeforces profile <span>↗</span></div>
+          </a>
+          <a class="progress-card leetcode-card reveal delay-1" href="https://leetcode.com/u/endriastensay84/" target="_blank" rel="noopener noreferrer">
+            <div class="platform-top"><span class="platform-mark lc-mark">LC</span><span class="platform-name">LEETCODE</span><span class="external-arrow">↗</span></div>
+            <div class="progress-focus" data-i18n="progress.lcFocus">Data structures &amp; algorithms</div>
+            <div class="progress-divider"></div>
+            <div class="progress-details"><span data-i18n="progress.language">Profile language</span><b>Python 3</b></div>
+            <div class="progress-details"><span data-i18n="progress.learning">Learning path</span><b>DSA fundamentals</b></div>
+            <div class="progress-cta" data-i18n-html="progress.lcLink">View LeetCode profile <span>↗</span></div>
+          </a>
+          <a class="progress-card github-card reveal delay-2" href="https://github.com/endriastensay" target="_blank" rel="noopener noreferrer">
+            <div class="platform-top"><span class="platform-mark gh-mark">GH</span><span class="platform-name">GITHUB</span><span class="external-arrow">↗</span></div>
+            <div class="github-handle">@endriastensay</div>
+            <p class="github-description" data-i18n="progress.githubText">Source code, experiments, and projects I’m working on.</p>
+            <div class="github-repo-link" data-i18n-html="progress.repoLink">Explore repositories <span>↗</span></div>
+          </a>
+        </div>
+        <p class="snapshot-note" data-i18n="progress.note">Open each profile to see my latest practice activity.</p>
+      </div>
+    </section>
+
+    <section class="section section-pad section-astu" id="journey">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="section-index" data-i18n="astu.index">05 / UNIVERSITY &amp; EDUCATION</p>
+            <h2 data-i18n-html="astu.title">Learning at ASTU.<br /><span class="muted-heading">Building what’s next.</span></h2>
+          </div>
+          <p class="section-intro" data-i18n="astu.intro">My academic journey is at Adama Science and Technology University, where I study Computer Science &amp; Engineering and connect classroom concepts with practical software projects.</p>
+        </div>
+
+        <div class="astu-layout astu-layout-clean">
+          <div class="astu-visual-column reveal">
+            <article class="astu-brand-panel">
+              <div class="astu-brand-topline"><span>ASTU / 01</span><span>ADAMA · ETHIOPIA</span></div>
+              <div class="astu-brand-core">
+                <span class="astu-logo-wrap astu-logo-hero">
+                  <img class="astu-logo" src="https://logo.et/logos/adama-science-and-technology-university/adama-science-and-technology-university-logo-432.png" alt="Adama Science and Technology University emblem" loading="lazy" />
+                  <span class="astu-logo-fallback" aria-hidden="true">ASTU</span>
+                </span>
+                <div class="astu-brand-copy">
+                  <span class="card-label" data-i18n="astu.academicLabel">MY UNIVERSITY</span>
+                  <h3>Adama Science and Technology University</h3>
+                  <p data-i18n="astu.location">Adama, Ethiopia</p>
+                </div>
+              </div>
+              <div class="astu-brand-values">
+                <span>SCIENCE</span><i></i><span>ENGINEERING</span><i></i><span>INNOVATION</span>
+              </div>
+              <a class="astu-brand-link" href="https://www.astu.edu.et/" target="_blank" rel="noopener noreferrer" data-i18n-html="astu.website">Official university website <span>↗</span></a>
+            </article>
+          </div>
+
+          <div class="astu-content-column reveal delay-1">
+            <article class="astu-dept-card">
+              <div class="astu-dept-card-top">
+                <div><span class="card-label" data-i18n="astu.collegeLabel">MY ACADEMIC AREA</span><h3 data-i18n="astu.collegeTitle">College of Electrical Engineering and Computing</h3></div>
+                <span class="astu-college-code">CoEEC</span>
+              </div>
+              <p class="astu-college-intro" data-i18n="astu.collegeIntro">The college includes three departments and a Software Engineering program under CSE:</p>
+              <div class="astu-dept-list">
+                <div><span>01</span><b data-i18n="astu.cseFull">Computer Science and Engineering (CSE)</b></div>
+                <div><span>02</span><b data-i18n="astu.eceFull">Electronics and Communication Engineering (ECE)</b></div>
+                <div><span>03</span><b data-i18n="astu.epceFull">Electrical Power and Control Engineering (EPCE)</b></div>
+                <div class="astu-program-row"><span>↳</span><b data-i18n="astu.seFull">Software Engineering program under CSE</b></div>
+              </div>
+            </article>
+
+            <article class="astu-explorer-card">
+              <div class="astu-explorer-heading"><span class="card-label" data-i18n="astu.explorerLabel">A SMALL TECHNOLOGY GUIDE</span><span class="astu-live-dot"><i></i><span data-i18n="astu.autoExplore">Explore the fields</span></span></div>
+              <div class="astu-dept-tabs" role="tablist" aria-label="ASTU technology fields">
+                <button type="button" class="astu-dept-tab is-active" data-dept="cse" role="tab" aria-selected="true" data-i18n="astu.tabCse">CSE</button>
+                <button type="button" class="astu-dept-tab" data-dept="ece" role="tab" aria-selected="false" data-i18n="astu.tabEce">ECE</button>
+                <button type="button" class="astu-dept-tab" data-dept="epce" role="tab" aria-selected="false" data-i18n="astu.tabEpce">EPCE</button>
+                <button type="button" class="astu-dept-tab" data-dept="se" role="tab" aria-selected="false" data-i18n="astu.tabSe">Software Eng.</button>
+              </div>
+              <div class="astu-dept-info" aria-live="polite">
+                <span class="astu-dept-symbol" id="astuDeptSymbol" aria-hidden="true">{ }</span>
+                <div><h4 id="astuDeptTitle">Computer Science &amp; Engineering</h4><p id="astuDeptDescription">Programming, algorithms, data structures, software systems, and intelligent applications.</p></div>
+              </div>
+              <div class="astu-dept-progress" aria-hidden="true"><span id="astuDeptProgress"></span></div>
+            </article>
+          </div>
+        </div>
+
+        <div class="astu-goals reveal">
+          <div class="astu-goals-heading"><p class="section-index" data-i18n="journey.focus">WHAT I'M WORKING TOWARD</p><span data-i18n="astu.goalsNote">University learning + practical building</span></div>
+          <div class="astu-goals-grid">
+            <div class="focus-row"><span>01</span><div><h3 data-i18n="journey.goal1">Become an AI Engineer</h3><p data-i18n="journey.goal1Text">Build a strong foundation in AI and intelligent systems.</p></div></div>
+            <div class="focus-row"><span>02</span><div><h3 data-i18n="journey.goal2">Grow as a Software Engineer</h3><p data-i18n="journey.goal2Text">Design, develop, and ship reliable software from frontend to backend.</p></div></div>
+            <div class="focus-row"><span>03</span><div><h3 data-i18n="journey.goal3">Keep learning by building</h3><p data-i18n="journey.goal3Text">Connect university theory with practical projects and teamwork.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-pad section-collab" id="collaborate">
+      <div class="container collab-panel reveal">
+        <div class="collab-decoration" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        <div class="collab-content">
+          <p class="section-index" data-i18n="collab.index">06 / OPEN TO COLLABORATION</p>
+          <h2 data-i18n-html="collab.title">Good ideas get<br />better <span class="gradient-text">together.</span></h2>
+          <p data-i18n="collab.text">I’m interested in connecting with developers, designers, and fellow students to build practical web applications, AI-powered learning tools, and projects that solve real problems.</p>
+          <a class="button button-primary" href="https://t.me/Entn84" target="_blank" rel="noopener noreferrer" data-i18n-html="collab.button">Start a conversation <span>↗</span></a>
+        </div>
+        <div class="collab-side">
+          <span class="collab-side-label" data-i18n="collab.topics">LET'S BUILD AROUND</span>
+          <span class="collab-topic" data-i18n-html="collab.topic1">AI &amp; learning tools <b>↗</b></span>
+          <span class="collab-topic" data-i18n-html="collab.topic2">Web applications <b>↗</b></span>
+          <span class="collab-topic" data-i18n-html="collab.topic3">Student-led projects <b>↗</b></span>
+          <span class="collab-topic" data-i18n-html="collab.topic4">Open-source learning <b>↗</b></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-pad" id="connect">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="section-index" data-i18n="contact.index">07 / CONTACT</p><h2 data-i18n-html="contact.title">Let's connect<br /><span class="muted-heading">and create.</span></h2></div>
+          <p class="section-intro" data-i18n="contact.intro">Have a project idea, want to collaborate, or simply want to talk about software and AI? Reach out through one of these channels.</p>
+        </div>
+        <div class="contact-grid reveal">
+          <a class="contact-card" href="https://t.me/Entn84" target="_blank" rel="noopener noreferrer"><span class="contact-icon">↗</span><span class="contact-label">TELEGRAM</span><strong>@Entn84</strong><span class="contact-arrow">↗</span></a>
+          <a class="contact-card" href="https://www.linkedin.com/in/endrias-tensay/" target="_blank" rel="noopener noreferrer"><span class="contact-icon">in</span><span class="contact-label">LINKEDIN</span><strong>endrias-tensay</strong><span class="contact-arrow">↗</span></a>
+          <a class="contact-card" href="https://github.com/endriastensay" target="_blank" rel="noopener noreferrer"><span class="contact-icon">GH</span><span class="contact-label">GITHUB</span><strong>endriastensay</strong><span class="contact-arrow">↗</span></a>
+          <a class="contact-card" href="https://x.com/Endrias8416" target="_blank" rel="noopener noreferrer"><span class="contact-icon">𝕏</span><span class="contact-label">X / TWITTER</span><strong>@Endrias8416</strong><span class="contact-arrow">↗</span></a>
+          <a class="contact-card" href="tel:+251984168743"><span class="contact-icon">☎</span><span class="contact-label">PHONE</span><strong>+251 984 168 743</strong><span class="contact-arrow">↗</span></a>
+          <button class="contact-card contact-copy" type="button" id="copyDiscord" data-copy="kiyu84"><span class="contact-icon">◉</span><span class="contact-label">DISCORD</span><strong>kiyu84</strong><span class="contact-arrow" id="discordCopyLabel" data-i18n="contact.copy">Copy ID</span></button>
+        </div>
+        <div class="language-row reveal"><span class="language-title" data-i18n="contact.languages">LANGUAGES</span><div class="language-pills"><span>Afaan Oromoo</span><span>አማርኛ</span><span>English</span></div><span class="language-note" data-i18n="contact.threeLanguages">Three languages</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top"><a class="brand" href="#top"><span class="brand-mark">ET<span>.</span></span><span class="brand-name">ENDRIAS <b>TENSAY</b></span></a><span class="footer-note" data-i18n="footer.note">DESIGNED &amp; BUILT WITH CURIOSITY.</span><a href="#top" class="back-top" data-i18n="footer.top">BACK TO TOP ↑</a></div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> Endrias Tensay. All rights reserved.</span><span data-i18n="footer.bottom">Software · AI · Problem Solving</span></div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" data-i18n="contact.copied">Discord ID copied</div>
+  <script src="script.js"></script>
+</body>
+</html>
